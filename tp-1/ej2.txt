@@ -1,0 +1,20 @@
+Ejercicio 2) Dentro de la fábrica, algunos procesos siguen patrones repetitivos. Analizar las funciones:
+- produccionEnParalelo
+- produccionReplicada
+
+2.1) Identificar y describir el patrón en común que utilizan.
+(Pista: ¿Que tienen en común?¿Que tienen de diferente?)
+Las funciones produccionEnParalelo y produccionReplicada hacen basicamente lo mismo pero con distinta operacion, las dos arrancan con un valor inicial, usan un for para repetir varias veces y en cada vuelta modifican ese resultado
+o sea, las dos van acumulando un resultado paso a paso dentro de un ciclo
+la diferencia esta en lo que hacen en cada paso:
+produccionEnParalelo va sumando el mismo numero varias veces (como si fuera una multiplicacion)
+produccionReplicada va multiplicando varias veces (como una potencia), pero usando la funcion anterior
+las dos repiten un proceso varias veces, pero cambia la operación que aplican
+
+2.2) ¿Creés que este patrón podría generalizarse?
+Si, se puede generalizar porque ambas funciones siguen la misma estructura: 
+inicializan un valor
+repiten un numero determinado de veces
+aplican un proceso en cada interación
+devuelven el resultado final
+lo unico que cambia es que operacion se hace en cada vuelta entonces en vez de hacer funciones separadas se podria hacer una sola funcion mas general que reciba el valor inicial, reciba cuantas veces repetir y reciba que operacion aplicar, asi se puede reutilizar el mismo codigo y solo cambiar la operacion segun lo que se necesite
